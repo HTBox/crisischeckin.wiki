@@ -1,3 +1,2 @@
-Default Administrator account
-User name: Administrator
-Password: P@$$w0rd
+**User name:** Administrator <br>
+**Password:** P@$$w0rd
