@@ -1,7 +1,7 @@
      Mobile app (repeat for each platform)
 * Create app icons and splash screens
 *  Create home landing page layout
-++  Volunteer button
+**  Volunteer button
 +  Upcoming  list
 +  History list
 +  Add collapsed appbar With login/logout button
