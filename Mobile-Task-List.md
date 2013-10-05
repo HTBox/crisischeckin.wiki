@@ -1,4 +1,4 @@
-     Mobile app (repeat for each platform)
+#Mobile app (repeat for each platform)
 * Create app icons and splash screens
 * Create home landing page layout
     *  Volunteer button
@@ -22,6 +22,6 @@
     *  create register page (consider webview/oauth)
     *  create settings/logout page
 
-Azure/cloud
+#Azure/cloud
 *  Consider create a mobile service for easier integration with crisis checkin data
 *   Fire toast/live tile changes when there are new crises
