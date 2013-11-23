@@ -1,4 +1,3 @@
-These are the clusters:
 * Agriculture Cluster
 * Camp Coordination and Management Cluster
 * Early Recovery Cluster
