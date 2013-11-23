@@ -1,0 +1,1 @@
+The default administrator credentials are: `Administrator`/`P@$$w0rd`
