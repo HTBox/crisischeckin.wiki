@@ -1,1 +1,1 @@
-Welcome to the crisischeckin wiki!
+Welcome to the Crisis Checkin wiki!
