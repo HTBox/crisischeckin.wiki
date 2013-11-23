@@ -1,18 +1,18 @@
 The combination of EF code first, azure, and the simple membership provider means that the EF automatic migrations don't work. The automatic migrations want to remove the tables, but the model table has a link to the membership provider link. Those fail.
 
-Instead, we follow the [manual migrations strategy][1] for our model. We pretty much follow whats there, with the following differences:
+Instead, we follow the [manual migrations strategy][1] for our model. We pretty much follow what's there, with the following differences:
 
  1. Make sure to use the package manager console to apply the migrations locally.
  1. Use the update-Migrations command to generate a script that runs against the Azure DB.
 
 ### Initial Database Setup
 
- 1. Create an initial database with no tables
- 1. Open the package manager console, choose the Models project from the dropdown list and type Update-Database
+ 1. Create an initial database with no tables.
+ 1. Open the package manager console, choose the Models project from the dropdown list and type `Update-Database`.
 
 ### Running Migrations
 
- 1. Open the package manager console, choose the Models project and type Update-Database
+ 1. Open the package manager console, choose the Models project and type `Update-Database`.
 
 ### Creating Migrations
 
