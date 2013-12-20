@@ -1,4 +1,4 @@
-The aim of the cluster approach is to strengthen partnerships and ensure more predictability and accountability in international responses to humanitarian emergencies, by clarifying the division of labour among organisations, and better defining their roles and responsibilities within the key sectors of the response. (from the UN clusters page)
+The aim of the cluster approach is to strengthen partnerships and ensure more predictability and accountability in international responses to humanitarian emergencies, by clarifying the division of labour among organisations, and better defining their roles and responsibilities within the key sectors of the response. (from the [UN clusters page](http://business.un.org/en/documents/6852))
 
 The clusters that are defined by the UN include:
 
