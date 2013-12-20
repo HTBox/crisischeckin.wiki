@@ -13,3 +13,5 @@ The clusters that are defined by the UN include:
 * Nutrition Cluster
 * Protection Cluster
 * Water and Sanitation Cluster
+
+![clusters](http://www.unocha.org/sites/default/files/OCHA_Category/What%20We%20Do/cluster-leads.png)
