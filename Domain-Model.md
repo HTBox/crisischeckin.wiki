@@ -18,3 +18,8 @@ A volunteer can commit to volunteer in a disaster for a specific time period.
 * **open question:** Does a volunteer commits for a specific cluster? currently the cluster is associated with the person (volunteer) at registration, can't the same volunteer commit to different disasters with different clusters?
 * **open question:** Can a volunteer commit for multiple disasters/clusters simultaneously? i.e. he is available for several clusters/disaster but later appointed to one of them
 * **open question**: Is it required to specify the end date? what if the volunteer is available until further notice?
+
+Currently, a disaster is defined by a disaster Id, name and whether it is active.
+* **open question** Is the disaster name be unique? (this is the current implementation)
+* **open question** What uniquely identifies a disaster? (Is it a DisNo described above?)
+* **open question** Do disasters have start date? end date? what are the formal terms? Can we deduce that a disaster is active if it only has a start date?
