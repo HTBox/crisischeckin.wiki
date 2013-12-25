@@ -20,8 +20,7 @@ last three digits are sequence numbers within the fiscal year. Numbers 001 throu
 * **open question:** Can a volunteer commit for multiple disasters/clusters simultaneously? i.e. he is available for several clusters/disaster but later appointed to one of them
 * **open question**: Is it required to specify the end date? what if the volunteer is available until further notice?
 
-Currently, a disaster is defined by a disaster Id, name and whether it is active.
+A disaster is defined by a disaster Id, name, start date and whether it is active.
 * **open question** Is the disaster name be unique? (this is the current implementation)
 * **open question** What uniquely identifies a disaster? (Is it a DisNo described above?) [Bill Wagner] Good question, so far we'd like to have a unique 'friendly' name for volunteers'. [moranlf] the friendly name in our system can be unique, but I still suggest that we use some attribute that NGOs are currently familiar with and use it to identify disasters.
-* **closed question** Do disasters have start date? end date? what are the formal terms? Can we deduce that a disaster is active if it only has a start date?
-* **answer**: Obviously, they have a start date. We decided against an end date, but rather gave administrators the ability to 'close' a disaster site. We decided that because it's not easy to predict when a site will close. It would probably surprise many of the folks working on this app how long-lived some efforts are. There are still volunteers helping people recover from natural disasters that took place before 2008. 
+* **open question**  The term 'disaster site' was mentioned. is there any relation between a 'site' and a 'disaster' (e.g multiple sites can be opened per disaster), or do they mean the same ?
