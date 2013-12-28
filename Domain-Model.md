@@ -9,7 +9,7 @@ This page is aimed at defining a ubiquitous language for the project, in order t
 
 ### Concepts:
 * **Disaster**: A sudden, calamitous event that seriously disrupts the functioning of a community or society and causes human, material, and economic or environmental losses that exceed the community’s or society’s ability to cope using its own resources. A disaster is identified by a disaster number (_DISNO_), where the first two digits of the DISNO indicate the fiscal year in which the event occurred; the 
-last three digits are sequence numbers within the fiscal year. Numbers 001 through 100 are assigned to declared disasters and numbers 101 through 999 to undeclared disasters.
+last three digits are sequence numbers within the fiscal year. Numbers 001 through 100 are assigned to declared disasters and numbers 101 through 999 to undeclared disasters. Another mean of identifying disasters is [Glide](http://www.glidenumber.net/).
 * **Volunteer Commitment**: A commitment made by a volunteer to be available for a particular disaster in the specified commitment time period.
 * **[[Clusters]]**: An area of expertise defined by the UN under which humanitarian efforts at each disaster are managed. The list of clusters is managed by the UN, and will change or update very infrequently, if at all. Volunteers register under their area of expertise by cluster.
 
@@ -22,5 +22,5 @@ last three digits are sequence numbers within the fiscal year. Numbers 001 throu
 
 A disaster is defined by a disaster Id, name, start date and whether it is active.
 * **open question** Is the disaster name be unique? (this is the current implementation)
-* **open question** What uniquely identifies a disaster? (Is it a DisNo described above?) [Bill Wagner] Good question, so far we'd like to have a unique 'friendly' name for volunteers'. [moranlf] the friendly name in our system can be unique, but I still suggest that we use some attribute that NGOs are currently familiar with and use it to identify disasters.
+* **open question** What uniquely identifies a disaster? (Is it a DisNo/Glide described above?) [Bill Wagner] Good question, so far we'd like to have a unique 'friendly' name for volunteers'. [moranlf] the friendly name in our system can be unique, but I still suggest that we use some attribute that NGOs are currently familiar with and use it to identify disasters.
 * **open question**  The term 'disaster site' was mentioned. is there any relation between a 'site' and a 'disaster' (e.g multiple sites can be opened per disaster), or do they mean the same ?
