@@ -30,12 +30,11 @@ NOTE: Some of this is out of date due to other decisions made 9/10 Aug 2014. Som
 
 ## Notes on Current App Functionality
 This should all be documented in code, but it may be needed by others.
+ * Currently, the Android app has an intent filter that lets it picks up the following custom URI: "crisischeckin://CrisisCheckinMobile.Android". It should be possible to send additional information through the query string (e.g., "crisischeckin://CrisisCheckinMobile.Android?disaster=13" to send a disaster ID of 13), but support for receiving this data will need to be added to the activity in MainActivity.cs. @menewman  
 
 
 ## Thoughts and Ideas
 Things that are future, ideas, out of scope for now, etc. Slot these in later, or something. 
- * Currently, the Android app has an intent filter that lets it picks up the following custom URI: "crisischeckin://CrisisCheckinMobile.Android". It should be possible to send additional information through the query string (e.g., "crisischeckin://CrisisCheckinMobile.Android?disaster=13" to send a disaster ID of 13), but support for receiving this data will need to be added to the activity in MainActivity.cs. @menewman
-
 
 #### Future: Gather BI With Custom Linking
  * It is expected (the Aug 2014 client plan) that Coordinators will invite volunteers to the specific Disaster by linked email or SMS. This will be an encoded URL which will launch the mobile application and (via a custom URI) link directly to the Disaster page. 
