@@ -57,3 +57,10 @@
  * What with titles (doctors, esp.), complex names to differentiate individuals (middle names, generational titles), regional or cultural variations (labels for fields, which name to display first), this avoids all issues. Users enter the name they wish to be known and addressed as, in their conventional order. 
  * (Steven Hoober 10 Aug 2014)
 
+### Crazy SMS Ideas
+Since this is likely to be used in environments with poor and intermittent mobile coverage, data may not be available. Other methods to get updates might be useful. All these only really matter once the app gets to the point it does things like hands out work assignments. Still good to plan on it. 
+ * SMS response: Sign up for a spot in like at the DMV here (yes, real place. You'll make someone mad if you do this, but no one we know). Play with the responses available. This might be a useful backup, by providing this integral to the SMS notifications. If the app is not updating, the user can respond to get more or different info, accept the work, change their status, etc.
+ * Load data via SMS: Yes, SMS is still 160 characters long, but clever encoding schemes and multipart messages could allow updating small bits of the database, slowly, over a series of SMS messages. Attaching the data to a link would allow the app to absorb it via the custom URI scheme. The end result would be easier to read than a series of text messages, and would be saved to the app so it could be dealt with as usual. 
+ * Danger: MMS (attaching images and other files to a text message) will turn the /entire message/ into a data-delivered message. Nothing goes over the SMS channel. So, don't do that. 
+ * (Steven Hoober 10 Aug 2014)
+
