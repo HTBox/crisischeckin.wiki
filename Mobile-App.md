@@ -30,37 +30,41 @@
  * It is expected (the Aug 2014 client plan) that Coordinators will invite volunteers to the specific Disaster by linked email or SMS. This will be an encoded URL which will launch the mobile application and (via a custom URI) link directly to the Disaster page. 
  * Make the code sent include not just raw keyvalues for the Disaster but another value for the Coordinator (and suitably encoded also I assume). Log the opened state with a Disaster Committment, including the keyvalue used whe custom URIs are the method that opened the Disaster page. 
  * Later, when gathered data is analyzed, volunteers can be associated with Coordinators. A tree of individuals can be built with no additional manual entry. 
- * (Steven Hoober 10 Aug 2014)
+ * (@shoobe01 10 Aug 2014)
 
 ### Careful: Pass and Record Location Accuracy
  * Whenever LBS is used to record the users' location automatically, it will pass high-precision coordinates (probably lat/long). However, accuracy of GNSS (GPS, GLONASS, etc.) varies widely, and coarse location (cell, sector, multilateration) is quite likely to be used for many locations, and could be off by several miles. 
  * Note that this is available. In Android, it is available by getAccuracy()
  * DO carefully note what this means, and interpret the data for the consumer of the information. For Android, the getAccuracy value is CEP R68 in meters. There is a 68% chance the target is within the circle, whose radius is measured in meters. This is not obvious, at all. 
- * (Steven Hoober 10 Aug 2014)
+ * (@shoobe01 10 Aug 2014)
 
 ### Future: Display Coordinates in Many Formats
  * Decimal Lat/Long is automatically created by many systems and is able to be imported into common tools like Google Maps. However, it is not very commonly used by any actual human end users or legacy systems. 
  * Many many others must be offered to allow it to work with local authorities, legacy digital GIS systems and legacy paper maps. 
  * There are (IIRC) 60-100 coordinate systems you'll have to support. I might also be good to support datum (many of those also). 
- * (Steven Hoober 10 Aug 2014)
+ * (@shoobe01 10 Aug 2014)
 
 ### Support SMS as well as email
  * There are 700 million users of email. There are 5 BILLION SMS users. And, trending that way. Even in the US, numerous "digital natives" only use email when required to, so may not check regularly, or even forget their authentication credentials so require reset. 
  * In austere environments, SMS is vastly more reliable and lower power than data, so SMS based contact can be used more effectively. 
  * SO: SMS should be supported (alongside email) as an identifying credential. The username can be a phone number or email address, and only one is required, but both may be entered at profile creation. 
- * (Steven Hoober 10 Aug 2014)
+ * (@shoobe01 10 Aug 2014)
 
 ### Combine Firstname and Lastname
  * The mobile app is being designed (and maybe built if we got to it, but unlikely) with a single name field. 
  * This should be propogated into the datastore and all other front ends.
  * There is no value in two fields, as the data is not validated or otherwise used. 
  * What with titles (doctors, esp.), complex names to differentiate individuals (middle names, generational titles), regional or cultural variations (labels for fields, which name to display first), this avoids all issues. Users enter the name they wish to be known and addressed as, in their conventional order. 
- * (Steven Hoober 10 Aug 2014)
+ * (@shoobe01 10 Aug 2014)
 
 ### Crazy SMS Ideas
 Since this is likely to be used in environments with poor and intermittent mobile coverage, data may not be available. Other methods to get updates might be useful. All these only really matter once the app gets to the point it does things like hands out work assignments. Still good to plan on it. 
  * SMS response: Sign up for a spot in like at the DMV here (yes, real place. You'll make someone mad if you do this, but no one we know). Play with the responses available. This might be a useful backup, by providing this integral to the SMS notifications. If the app is not updating, the user can respond to get more or different info, accept the work, change their status, etc.
  * Load data via SMS: Yes, SMS is still 160 characters long, but clever encoding schemes and multipart messages could allow updating small bits of the database, slowly, over a series of SMS messages. Attaching the data to a link would allow the app to absorb it via the custom URI scheme. The end result would be easier to read than a series of text messages, and would be saved to the app so it could be dealt with as usual. 
  * Danger: MMS (attaching images and other files to a text message) will turn the /entire message/ into a data-delivered message. Nothing goes over the SMS channel. So, don't do that. 
- * (Steven Hoober 10 Aug 2014)
+ * (@shoobe01 10 Aug 2014)
 
+## Things We're Not Doing, 9/10 August 2014
+This is done near the end of day 2, so things may be missing, or mis-remembered
+ * 
+ * (@shoobe01 10 Aug 2014)
