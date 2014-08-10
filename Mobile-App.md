@@ -36,6 +36,14 @@ This should all be documented in code, but it may be needed by others.
 ## Thoughts and Ideas
 Things that are future, ideas, out of scope for now, etc. Slot these in later, or something. 
 
+#### Expose Network Failures to the End User
+ * NOT sure how the UI would work, so ideas below are just strawmen.
+ * When the user has made a change, do something minor like a toast when it is saved successfully maybe.
+ * When not saved, inform them. Not a lot. Not a giant dialog, but something. An icon in the corner spinning and spinning and spinning. Or a bar that slides up and says saving, then eventually: Could not save. 
+ * Any need for manually re-synching? Might be good to be able to tell the app to stop, and to restart, when coverage is back. 
+ * TRY to make the data trials very efficient. Don't waste power.
+ * ([@shoobe01](http://github.com/shoobe01) 10 Aug 2014)
+
 #### Future: Gather BI With Custom Linking
  * It is expected (the Aug 2014 client plan) that Coordinators will invite volunteers to the specific Disaster by linked email or SMS. This will be an encoded URL which will launch the mobile application and (via a custom URI) link directly to the Disaster page. 
  * Make the code sent include not just raw keyvalues for the Disaster but another value for the Coordinator (and suitably encoded also I assume). Log the opened state with a Disaster Committment, including the keyvalue used whe custom URIs are the method that opened the Disaster page. 
