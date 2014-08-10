@@ -30,7 +30,7 @@ NOTE: Some of this is out of date due to other decisions made 9/10 Aug 2014. Som
 
 ## Notes on Current App Functionality
 This should all be documented in code, but it may be needed by others.
- * Currently, the Android app has an intent filter that lets it picks up the following custom URI: "crisischeckin://CrisisCheckinMobile.Android". It should be possible to send additional information through the query string (e.g., "crisischeckin://CrisisCheckinMobile.Android?disaster=13" to send a disaster ID of 13), but support for receiving this data will need to be added to the activity in MainActivity.cs. @menewman  
+ * Currently, the Android app has an intent filter that lets it picks up the following custom URI: "crisischeckin://CrisisCheckinMobile.Android". It should be possible to send additional information through the query string (e.g., "crisischeckin://CrisisCheckinMobile.Android?disaster=13" to send a disaster ID of 13), but support for receiving this data will need to be added to the activity in MainActivity.cs. For more information about this in general, [see the links on this page under the "Custom URI Schemes" section.](http://4ourth.com/wiki/Leverage%20Existing%20Device%20Capabilities#Custom_URI_Schemes) @menewman  
 
 
 ## Thoughts and Ideas
