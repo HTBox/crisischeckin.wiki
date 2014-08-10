@@ -1,4 +1,5 @@
 ### Tasks
+NOTE: Some of this is out of date due to other decisions made 9/10 Aug 2014. Someone who knows the project as a whole well needs to review it @shoobe01
  * Create app icons and splash screens
  * Create home landing page layout
    * Volunteer button
@@ -26,32 +27,42 @@
  * Consider create a mobile service for easier integration with crisis checkin data
  * Fire toast/live tile changes when there are new crises
 
-### Future: Gather BI With Custom Linking
+
+## Notes on Current App Functionality
+This should all be documented in code, but it may be needed by others.
+
+
+## Thoughts and Ideas
+Things that are future, ideas, out of scope for now, etc. Slot these in later, or something. 
+ * Currently, the Android app has an intent filter that lets it picks up the following custom URI: "crisischeckin://CrisisCheckinMobile.Android". It should be possible to send additional information through the query string (e.g., "crisischeckin://CrisisCheckinMobile.Android?disaster=13" to send a disaster ID of 13), but support for receiving this data will need to be added to the activity in MainActivity.cs. @menewman
+
+
+#### Future: Gather BI With Custom Linking
  * It is expected (the Aug 2014 client plan) that Coordinators will invite volunteers to the specific Disaster by linked email or SMS. This will be an encoded URL which will launch the mobile application and (via a custom URI) link directly to the Disaster page. 
  * Make the code sent include not just raw keyvalues for the Disaster but another value for the Coordinator (and suitably encoded also I assume). Log the opened state with a Disaster Committment, including the keyvalue used whe custom URIs are the method that opened the Disaster page. 
  * Later, when gathered data is analyzed, volunteers can be associated with Coordinators. A tree of individuals can be built with no additional manual entry. 
  * (@shoobe01 10 Aug 2014)
- * Currently, the Android app has an intent filter that lets it picks up the following custom URI: "crisischeckin://CrisisCheckinMobile.Android". It should be possible to send additional information through the query string (e.g., "crisischeckin://CrisisCheckinMobile.Android?disaster=13" to send a disaster ID of 13), but support for receiving this data will need to be added to the activity in MainActivity.cs.
 
-### Careful: Pass and Record Location Accuracy
+
+#### Careful: Pass and Record Location Accuracy
  * Whenever LBS is used to record the users' location automatically, it will pass high-precision coordinates (probably lat/long). However, accuracy of GNSS (GPS, GLONASS, etc.) varies widely, and coarse location (cell, sector, multilateration) is quite likely to be used for many locations, and could be off by several miles. 
  * Note that this is available. In Android, it is available by getAccuracy()
  * DO carefully note what this means, and interpret the data for the consumer of the information. For Android, the getAccuracy value is CEP R68 in meters. There is a 68% chance the target is within the circle, whose radius is measured in meters. This is not obvious, at all. 
  * (@shoobe01 10 Aug 2014)
 
-### Future: Display Coordinates in Many Formats
+#### Future: Display Coordinates in Many Formats
  * Decimal Lat/Long is automatically created by many systems and is able to be imported into common tools like Google Maps. However, it is not very commonly used by any actual human end users or legacy systems. 
  * Many many others must be offered to allow it to work with local authorities, legacy digital GIS systems and legacy paper maps. 
  * There are (IIRC) 60-100 coordinate systems you'll have to support. I might also be good to support datum (many of those also). 
  * (@shoobe01 10 Aug 2014)
 
-### Support SMS as well as email
+#### Support SMS as well as email
  * There are 700 million users of email. There are 5 BILLION SMS users. And, trending that way. Even in the US, numerous "digital natives" only use email when required to, so may not check regularly, or even forget their authentication credentials so require reset. 
  * In austere environments, SMS is vastly more reliable and lower power than data, so SMS based contact can be used more effectively. 
  * SO: SMS should be supported (alongside email) as an identifying credential. The username can be a phone number or email address, and only one is required, but both may be entered at profile creation. 
  * (@shoobe01 10 Aug 2014)
 
-### Combine Firstname and Lastname
+#### Combine Firstname and Lastname
  * The mobile app is being designed (and maybe built if we got to it, but unlikely) with a single name field. 
  * This should be propogated into the datastore and all other front ends.
  * There is no value in two fields, as the data is not validated or otherwise used. 
@@ -83,4 +94,3 @@ This is done near the end of day 2, so things may be missing, or mis-remembered.
  * Send app to others. Decope, cannot recall why. 
  * My Disasters. A dashboard (not a complex one, just a list). First descoped because most people work one, then merged with the Disaster List page as a minor status on each one allows users to see if they have committed to others in the future. 
  * (@shoobe01 10 Aug 2014)
-
