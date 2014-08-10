@@ -65,12 +65,22 @@ Since this is likely to be used in environments with poor and intermittent mobil
  * Danger: MMS (attaching images and other files to a text message) will turn the /entire message/ into a data-delivered message. Nothing goes over the SMS channel. So, don't do that. 
  * (@shoobe01 10 Aug 2014)
 
-#### TITLE
-SIGNON
+#### Authentication
+This is stuff we should do, but really are not going to get to this weekend
+ * Do not mask password fields. Ever. Certainly not on account creation. Also not on signon. Really. 
+ * Okay, if you must, have a toggle to allow hiding the password, if say someone plugs in their phone to demo it. There is no other reason in the real world, many cases of big, lawyer-laden companies using this. DO default to visible.
+ * For end users with the mobile app, I'd not encourage use of a password so much. People will sign on every few years when they get a new phone and will certainly have forgotten (also, website will generally auto signon with browser remembering). Instead, just have them use their identifier (phone or email) and work every signon like a recovery. Send them a code, they use that to get in.
+ * Yes! Use Custom URI to link this to the right place in the app without typing, and for some SMS clients it'll automatically launch the app even! 
+ * (@shoobe01 10 Aug 2014)
 
 ## Things We're Not Doing, 9/10 August 2014
-This is done near the end of day 2, so things may be missing, or mis-remembered
+This is done near the end of day 2, so things may be missing, or mis-remembered. These are decisions to not do stuff, or not do stuff now.  
  * Location services. Originally thought it was in scope for logging location when user arrives, etc. but clearly not enough time to do it. 
- * Assigning of actual tasks. Designed a flow which would switch the Disaster page to a more detailed status page for end users. Ideally, would   
- * 
+ * Assigning of actual tasks. Designed a flow which would switch the Disaster page to a more detailed status page for end users. The thought was to send details about the task (what to do, location, etc.) and the user would accept or reject it, to emulate the taking of the piece of paper and confirm it was received.
+ * Find disasters by location. No such data available. But a map on the first screen would look nice and inviting for those users, and demo well to the press. 
+ * Contact Coordinator. To solve issues, report problems etc. Probably just not needed as collated reporting is good enough. 
+ * Travel information. No real need to gather info that the volunteer is traveling, where they are before they get to the site, etc.
+ * Send app to others. Decope, cannot recall why. 
+ * My Disasters. A dashboard (not a complex one, just a list). First descoped because most people work one, then merged with the Disaster List page as a minor status on each one allows users to see if they have committed to others in the future. 
  * (@shoobe01 10 Aug 2014)
+
