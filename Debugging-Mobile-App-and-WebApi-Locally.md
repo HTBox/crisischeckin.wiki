@@ -8,4 +8,4 @@ Be sure to change the Port to 2077 (current port configured in webapi) when foll
 ## Running both on a Windows Machine
 The instructions in the link above are almost correct but instead don't add the last ```binding``` with the computer name to the ```applicationhost.config```.  When setting the firewall rule set the localport to 2077 (current port configured in webapi).  I also had to change the configuration of the mobile client to point at the ip registered with netsh.
 
-Another option fast option is: https://github.com/icflorescu/iisexpress-proxy.  Requires node.js installed.
+Another fast option is: https://github.com/icflorescu/iisexpress-proxy.  Requires node.js installed.
