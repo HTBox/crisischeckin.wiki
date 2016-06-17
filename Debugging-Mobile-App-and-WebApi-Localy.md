@@ -1,4 +1,4 @@
-It can be tricky to get both the API and the Mobile App debugging locally. Here are a few notes to help you get going:
+It can be tricky to get both the API and the [Mobile App debugging locally](https://twitter.com/jamesqquick/status/738774874915643392). Here are a few notes to help you get going:
 
 ## Running Xamarin Studio on the Mac with API in VM (Parallels etc)
 As of right now the best instructions we have found are: http://rasmustc.com/blog/Consume-IISExpress-WebAPI-from-OSX/
